@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>As ideias de Lamarck</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #000;
+      overflow: hidden;
+    }
+    .slide {
+      display: none;
+      width: 100vw;
+      height: 100vh;
+      padding: 60px;
+      box-sizing: border-box;
+      text-align: center;
+      position: relative;
+      background-size: cover;
+      background-position: center;
+    }
+    .active {
+      display: block;
+      animation: fade 1s;
+    }
+    @keyframes fade {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    .content-box {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+      box-shadow: 0px 0px 30px rgba(0,0,0,0.6);
+      border: 3px solid #52b788;
+    }
+    h1 {
+      font-size: 3em;
+      margin-bottom: 25px;
+      color: #1b4332;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+    }
+    p {
+      font-size: 1.5em;
+      line-height: 1.7em;
+      color: #081c15;
+    }
+    b {
+      color: #2d6a4f;
+    }
+    .footer {
+      position: absolute;
+      bottom: 20px;
+      width: 100%;
+      text-align: center;
+      font-size: 1.1em;
+      color: #ffffff;
+      text-shadow: 2px 2px 6px black;
+      letter-spacing: 1px;
+    }
+    .controls {
+      position: absolute;
+      bottom: 80px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 70px;
+    }
+    button {
+      background: linear-gradient(135deg, #52b788, #40916c);
+      border: none;
+      color: white;
+      font-size: 1.3em;
+      padding: 14px 30px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.4);
+    }
+    button:hover {
+      background: linear-gradient(135deg, #74c69d, #2d6a4f);
+      transform: scale(1.05);
+    }
+    /* Decorações */
+    .decor {
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      opacity: 0.35;
+      animation: float 6s infinite ease-in-out;
+    }
+    @keyframes float {
+      0% {transform: translateY(0);}
+      50% {transform: translateY(-25px);}
+      100% {transform: translateY(0);}
+    }
+    .decor.leaf { top: 30px; left: 40px; }
+    .decor.dna { bottom: 60px; right: 50px; animation-delay: 2s; }
+  </style>
+</head>
+<body>
+  <!-- Decorações flutuantes -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Leaf_icon_01.svg" class="decor leaf">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/DNA_icon.svg" class="decor dna">
+
+  <!-- Slide 1 -->
+  <div class="slide active" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/4/4f/Jean-Baptiste_de_Lamarck.jpg');">
+    <div class="content-box">
+      <h1>As ideias de Lamarck</h1>
+      <p>
+        No começo do século 19 o naturalista francês Jean-Baptiste Lamarck, mais conhecido como Lamarck,
+        sugeriu um mecanismo para explicar a transformação das espécies. Seu conjunto de ideias ficou conhecido como <b>Lamarckismo</b>.
+      </p>
+      <p>
+        Ele defendia que os organismos atuais teriam surgido a partir de outros mais simples,
+        com tendência a se tornarem gradualmente mais complexos.
+        Criou duas leis principais: a <b>lei do uso e desuso</b> e a <b>lei da herança das características adquiridas</b>.
+      </p>
+    </div>
+    <div class="footer">🌱 Evolução e História da Biologia</div>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="slide" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/f/f9/Giraffe_reaching.jpg');">
+    <div class="content-box">
+      <h1>Lei do uso e desuso</h1>
+      <p>
+        O uso frequente e contínuo de um órgão fortalece e desenvolve sua estrutura,
+        enquanto a falta de uso faz com que ele enfraqueça até desaparecer.
+      </p>
+      <p>
+        Exemplo: o <b>pescoço da girafa</b>, que teria se alongado por esticar tanto para alcançar as folhas,
+        transmitindo essa característica aos descendentes.
+      </p>
+    </div>
+    <div class="footer">🦒 Exemplo clássico do Lamarckismo</div>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="slide" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/0/09/DNA_icon.svg');">
+    <div class="content-box">
+      <h1>Lei da herança das características adquiridas</h1>
+      <p>
+        As modificações que ocorrem em um organismo, como o pescoço da girafa,
+        seriam preservadas nas gerações seguintes.
+      </p>
+      <p>
+        Mudanças adquiridas durante a vida poderiam ser transmitidas aos descendentes.
+        Exemplo: uma pessoa que malha muito os braços teria filhos já com braços mais fortes.
+      </p>
+    </div>
+    <div class="footer">🧬 Ideia de transmissão direta de características</div>
+  </div>
+
+  <!-- Slide 4 -->
+  <div class="slide" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/7/79/Phylogenetic_tree.svg');">
+    <div class="content-box">
+      <h1>O Lamarckismo hoje em dia</h1>
+      <p>
+        A genética moderna e a teoria da <b>seleção natural de Darwin</b> mostraram que as mudanças herdadas
+        vêm do material genético, não das características adquiridas.
+      </p>
+      <p>
+        Exemplo: entre duas girafas, a de pescoço menor teria dificuldades para se alimentar e seria extinta,
+        enquanto a de pescoço maior sobreviveria e deixaria descendentes.
+      </p>
+      <p>
+        O Lamarckismo é visto como uma <b>etapa histórica importante</b>, que abriu caminho para novas ideias.
+      </p>
+    </div>
+    <div class="footer">🌳 Ciência evolui com o tempo</div>
+  </div>
+
+  <!-- Controles -->
+  <div class="controls">
+    <button onclick="prevSlide()">⬅️ Anterior</button>
+    <button onclick="nextSlide()">Próximo ➡️</button>
+  </div>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.remove('active');
+        if (i === index) slide.classList.add('active');
+      });
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    // Atalhos do teclado
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+      if (e.key.toLowerCase() === 'f') toggleFullScreen();
+    });
+
+    // Função de tela cheia
+    function toggleFullScreen() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen();
+      } else {
+        if (document.exitFullscreen) {
+          document.exitFullscreen();
+        }
+      }
+    }
+  </script>
+</body>
+</html>
