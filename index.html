@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>As ideias de Lamarck</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: radial-gradient(circle at top left, #1b4332, #081c15);
+      overflow: hidden;
+      color: white;
+    }
+    /* Fundo animado */
+    .particles {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+    .particles span {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.5);
+      border-radius: 50%;
+      animation: floatParticles 12s linear infinite;
+    }
+    @keyframes floatParticles {
+      0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+      50% { opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+    }
+
+    .slide {
+      display: none;
+      width: 100vw;
+      height: 100vh;
+      padding: 60px;
+      box-sizing: border-box;
+      text-align: center;
+      position: relative;
+      background-size: cover;
+      background-position: center;
+    }
+    .active {
+      display: block;
+      animation: zoomFade 1s ease;
+    }
+    @keyframes zoomFade {
+      from {opacity: 0; transform: scale(1.05);}
+      to {opacity: 1; transform: scale(1);}
+    }
+    .content-box {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      border-radius: 25px;
+      padding: 45px;
+      max-width: 1000px;
+      margin: auto;
+      box-shadow: 0px 0px 25px rgba(0,0,0,0.6);
+      border: 2px solid rgba(255,255,255,0.3);
+    }
+    h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+      color: #ffffff;
+      text-shadow: 0 0 15px #52b788, 0 0 30px #74c69d;
+    }
+    p {
+      font-size: 1.4em;
+      line-height: 1.7em;
+      color: #f1f1f1;
+    }
+    b {
+      color: #95d5b2;
+    }
+    .footer {
+      position: absolute;
+      bottom: 15px;
+      width: 100%;
+      text-align: center;
+      font-size: 1.2em;
+      color: #d8f3dc;
+      text-shadow: 0px 0px 10px #40916c;
+    }
+    .controls {
+      position: absolute;
+      bottom: 90px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 70px;
+    }
+    button {
+      background: linear-gradient(135deg, #52b788, #2d6a4f);
+      border: none;
+      color: white;
+      font-size: 1.4em;
+      padding: 14px 32px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    }
+    button:hover {
+      background: linear-gradient(135deg, #95d5b2, #1b4332);
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #95d5b2;
+    }
+    /* Indicadores */
+    .indicators {
+      position: absolute;
+      bottom: 55px;
+      width: 100%;
+      text-align: center;
+    }
+    .dot {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      margin: 0 6px;
+      background: #ffffff80;
+      border-radius: 50%;
+      transition: background 0.3s, transform 0.3s;
+      cursor: pointer;
+    }
+    .dot.active {
+      background: #52b788;
+      transform: scale(1.3);
+      animation: pulse 1s infinite alternate;
+    }
+    @keyframes pulse {
+      from { box-shadow: 0 0 5px #52b788; }
+      to { box-shadow: 0 0 15px #95d5b2; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Fundo de partículas -->
+  <div class="particles">
+    <span style="left:10%; animation-delay:0s;"></span>
+    <span style="left:30%; animation-delay:2s;"></span>
+    <span style="left:50%; animation-delay:4s;"></span>
+    <span style="left:70%; animation-delay:1s;"></span>
+    <span style="left:90%; animation-delay:3s;"></span>
+  </div>
+
+  <!-- Slide 1 -->
+  <div class="slide active" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/4/4f/Jean-Baptiste_de_Lamarck.jpg');">
+    <div class="content-box">
+      <h1>As ideias de Lamarck</h1>
+      <p>No começo do século 19 o naturalista francês Jean-Baptiste Lamarck sugeriu um mecanismo para explicar a transformação das espécies. Seu conjunto de ideias ficou conhecido como <b>Lamarckismo</b>.</p>
+      <p>Ele defendia que os organismos atuais teriam surgido a partir de outros mais simples, com tendência a se tornarem gradualmente mais complexos. Criou duas leis principais: a <b>lei do uso e desuso</b> e a <b>lei da herança das características adquiridas</b>.</p>
+    </div>
+    <div class="footer">🌱 Evolução e História da Biologia</div>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="slide" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/f/f9/Giraffe_reaching.jpg');">
+    <div class="content-box">
+      <h1>Lei do uso e desuso</h1>
+      <p>O uso frequente e contínuo de um órgão fortalece e desenvolve sua estrutura, enquanto a falta de uso faz com que ele enfraqueça até desaparecer.</p>
+      <p>Exemplo: o <b>pescoço da girafa</b>, que teria se alongado por esticar tanto para alcançar as folhas, transmitindo essa característica aos descendentes.</p>
+    </div>
+    <div class="footer">🦒 Exemplo clássico do Lamarckismo</div>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="slide" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/0/09/DNA_icon.svg');">
+    <div class="content-box">
+      <h1>Lei da herança das características adquiridas</h1>
+      <p>As modificações que ocorrem em um organismo, como o pescoço da girafa, seriam preservadas nas gerações seguintes.</p>
+      <p>Mudanças adquiridas durante a vida poderiam ser transmitidas aos descendentes. Exemplo: uma pessoa que malha muito os braços teria filhos já com braços mais fortes.</p>
+    </div>
+    <div class="footer">🧬 Ideia de transmissão direta de características</div>
+  </div>
+
+  <!-- Slide 4 -->
+  <div class="slide" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/7/79/Phylogenetic_tree.svg');">
+    <div class="content-box">
+      <h1>O Lamarckismo hoje em dia</h1>
+      <p>A genética moderna e a teoria da <b>seleção natural de Darwin</b> mostraram que as mudanças herdadas vêm do material genético, não das características adquiridas.</p>
+      <p>Exemplo: entre duas girafas, a de pescoço menor teria dificuldades para se alimentar e seria extinta, enquanto a de pescoço maior sobreviveria e deixaria descendentes.</p>
+      <p>O Lamarckismo é visto como uma <b>etapa histórica importante</b>, que abriu caminho para novas ideias.</p>
+    </div>
+    <div class="footer">🌳 Ciência evolui com o tempo</div>
+  </div>
+
+  <!-- Controles -->
+  <div class="controls">
+    <button onclick="prevSlide()">⬅️ Anterior</button>
+    <button onclick="nextSlide()">Próximo ➡️</button>
+  </div>
+
+  <!-- Indicadores -->
+  <div class="indicators"></div>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const indicatorsContainer = document.querySelector('.indicators');
+
+    // Criar bolinhas
+    slides.forEach((_, i) => {
+      const dot = document.createElement('span');
+      dot.classList.add('dot');
+      if (i === 0) dot.classList.add('active');
+      dot.addEventListener('click', () => goToSlide(i));
+      indicatorsContainer.appendChild(dot);
+    });
+    const dots = document.querySelectorAll('.dot');
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.remove('active');
+        dots[i].classList.remove('active');
+        if (i === index) {
+          slide.classList.add('active');
+          dots[i].classList.add('active');
+        }
+      });
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      showSlide(currentSlide);
+    }
+
+    // Teclado
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') nextSlide();
+      if (e.key === 'ArrowLeft') prevSlide();
+      if (e.key.toLowerCase() === 'f') toggleFullScreen();
+    });
+
+    function toggleFullScreen() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen();
+      } else {
+        if (document.exitFullscreen) document.exitFullscreen();
+      }
+    }
+  </script>
+</body>
+</html>
